@@ -1,4 +1,4 @@
-Welcome to the check_iprinters wiki!
+Welcome to the check_iprinters wiki!<br>
 Tested against Novell iPrint Server 6.7.0.20150629-0.6.6, running on SLES 11,
 SP3 with OES 11, SP2.
 
